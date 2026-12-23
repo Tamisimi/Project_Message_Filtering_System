@@ -1,0 +1,141 @@
+id,text,label,category
+1,"Chào bạn, tối nay 7h mình đi ăn tối ở quán cũ nhé?",ham,ham
+2,"Em ơi, nhớ nộp báo cáo môn Phát triển hệ thống thông minh trước thứ 6 nha.",ham,ham
+3,"Anh đang trên đường về, khoảng 15 phút nữa tới nhà.",ham,ham
+4,"Cuối tuần này nhóm mình họp online lúc 9h sáng để phân công slide nhé.",ham,ham
+5,"Mẹ dặn con chiều nay ghé siêu thị mua giúp mẹ ít trái cây.",ham,ham
+6,"Cảm ơn bạn đã gửi tài liệu tham khảo, mình đã nhận được rồi.",ham,ham
+7,"Hôm nay trời mưa to quá, bạn nhớ mang áo mưa khi ra ngoài nhé.",ham,ham
+8,"Lịch thi cuối kỳ đã được cập nhật trên cổng thông tin sinh viên rồi đó.",ham,ham
+9,"Alo, trưa nay ăn cơm văn phòng hay đặt bún chả vậy mọi người?",ham,ham
+10,"Mình vừa push code mới lên GitHub, bạn pull về kiểm tra giúp mình nhé.",ham,ham
+11,"Chúc mừng sinh nhật bạn! Chúc bạn tuổi mới nhiều sức khỏe và thành công.",ham,ham
+12,"Thầy giáo vừa thông báo dời lịch thuyết trình sang tuần sau.",ham,ham
+13,"Bạn cho mình xin lại số điện thoại của anh Minh phòng kỹ thuật với.",ham,ham
+14,"Tối nay có trận bóng đá hay lắm, mấy anh em qua nhà mình xem chung không?",ham,ham
+15,"Đơn hàng của bạn đang được giao bởi shipper, vui lòng chú ý điện thoại.",ham,ham
+16,"Nhắc lịch: Bạn có cuộc hẹn khám răng vào 10:00 sáng mai.",ham,ham
+17,"Cậu làm xong phần biểu đồ EDA chưa? Gửi mình xem trước để ghép vào báo cáo.",ham,ham
+18,"Sáng mai mình đi công tác sớm, có việc gì gấp cứ nhắn tin cho mình nha.",ham,ham
+19,"Ok bạn, để mình kiểm tra lại dữ liệu rồi báo lại sau 30 phút.",ham,ham
+20,"Chiều nay 4h họp nhóm ở thư viện tầng 3 nhé các bạn.",ham,ham
+21,"Hey, are we still meeting for coffee at 3 PM today?",ham,ham
+22,"Please find attached the project report draft for your review.",ham,ham
+23,"Don't forget to bring your laptop to the lab session tomorrow.",ham,ham
+24,"I just got home safely, talk to you tomorrow morning!",ham,ham
+25,"Can you send me the link to the Google Drive folder?",ham,ham
+26,"Happy birthday! Wishing you all the best this year.",ham,ham
+27,"The lecture has been moved to Room 302 starting this Monday.",ham,ham
+28,"Thanks for helping me debug the FastAPI endpoint earlier.",ham,ham
+29,"Let me know when you arrive at the station so I can pick you up.",ham,ham
+30,"Dinner is ready whenever you want to come downstairs.",ham,ham
+31,"Hôm nay mình hơi mệt nên xin phép nghỉ buổi tập gym nhé.",ham,ham
+32,"Bạn đã thanh toán tiền điện tháng này chưa? Hôm nay hạn cuối đó.",ham,ham
+33,"Gửi bạn hóa đơn thanh toán tiền nước tháng 11 từ ứng dụng ngân hàng.",ham,ham
+34,"Thứ 2 tuần tới trường tổ chức hội thảo AI, bạn có đăng ký tham gia không?",ham,ham
+35,"Mình đã đặt vé xem phim suất 19h30, 19h mình qua đón bạn nhé.",ham,ham
+36,"Nhớ mang theo thẻ sinh viên khi vào phòng thi nha bạn.",ham,ham
+37,"Cảm ơn quý khách đã sử dụng dịch vụ giao hàng của chúng tôi.",ham,ham
+38,"Báo cáo tuần này đã hoàn thành 90%, chỉ còn phần kết luận nữa thôi.",ham,ham
+39,"Chiều nay tan làm sớm không? Đi uống trà sữa với tụi mình đi.",ham,ham
+40,"Mình đang ở cổng trường rồi, bạn xuống nhanh nhé.",ham,ham
+41,"Could you review my pull request when you have a free moment?",ham,ham
+42,"The server maintenance is scheduled for Sunday at 2 AM.",ham,ham
+43,"See you at the library after lunch!",ham,ham
+44,"I will call you back in ten minutes, currently in a meeting.",ham,ham
+45,"Did you finish the machine learning assignment yet?",ham,ham
+46,"Remember to save your work before shutting down the computer.",ham,ham
+47,"We need to buy some groceries on the way home.",ham,ham
+48,"Great presentation today, the professor seemed very impressed!",ham,ham
+49,"Let's grab lunch together at the cafeteria around noon.",ham,ham
+50,"Just checking in to see how your project is going.",ham,ham
+51,"Anh ơi tối nay về muộn thì nhắn em phần cơm nhé.",ham,ham
+52,"Cô giáo nhắc cả lớp đọc trước chương 4 trước buổi học ngày mai.",ham,ham
+53,"Mình đã chuyển khoản tiền quỹ lớp cho bạn rồi, kiểm tra giúp mình nhé.",ham,ham
+54,"Cuối tháng này lớp mình đi dã ngoại ở Ba Vì, bạn đi cùng cho vui.",ham,ham
+55,"Bạn có file slide mẫu của giảng viên không cho mình xin với.",ham,ham
+56,"Hẹn gặp lại bạn vào sáng thứ 5 tại văn phòng khoa.",ham,ham
+57,"Trời lạnh rồi, nhớ mặc thêm áo ấm khi đi học buổi sáng nhé.",ham,ham
+58,"Mình vừa gửi email xác nhận tham gia phỏng vấn tuần tới.",ham,ham
+59,"Cảm ơn anh đã hỗ trợ nhiệt tình trong dự án vừa qua.",ham,ham
+60,"Tối nay rảnh không, mình qua nhờ bạn chỉ giúp bài tập Python.",ham,ham
+61,"Your package has been delivered to the front desk.",ham,ham
+62,"Reminder: Team standup starts in 15 minutes.",ham,ham
+63,"Have a safe flight and text me when you land.",ham,ham
+64,"I left the keys on the kitchen counter for you.",ham,ham
+65,"Can we reschedule our call to 4 PM tomorrow?",ham,ham
+66,"Congratulations on passing the final exam!",ham,ham
+67,"I'll send you the updated spreadsheet right after lunch.",ham,ham
+68,"Thanks a lot for your quick response!",ham,ham
+69,"Do you want anything from the convenience store?",ham,ham
+70,"Let's finalize the slides tonight so we can practice tomorrow.",ham,ham
+71,"KHUYẾN MÃI SỐC! Giảm ngay 70% toàn bộ sản phẩm hôm nay duy nhất tại bit.ly/sale70.",spam,spam_promo
+72,"CHÚC MỪNG! Thuê bao của bạn đã trúng thưởng iPhone 16 Pro Max. Soạn DK gửi 8099 ngay!",spam,spam_promo
+73,"Vay tiền nhanh không cần thế chấp, giải ngân sau 15 phút, lãi suất 0% tháng đầu. Gọi 0900123456.",spam,spam_promo
+74,"Mua 1 tặng 1 trà sữa và pizza chỉ trong hôm nay! Đặt ngay tại https://promo-deal.example.com",spam,spam_promo
+75,"Cơ hội đầu tư chứng khoán lợi nhuận 300% mỗi tháng, cam kết không rủi ro! Tham gia nhóm VIP ngay.",spam,spam_promo
+76,"SIM SỐ ĐẸP giá rẻ bất ngờ, tứ quý ngũ quý giảm giá 50% chỉ từ 199k. Liên hệ ngay!",spam,spam_promo
+77,"Flash Sale 12.12! Săn voucher 1 triệu đồng miễn phí vận chuyển toàn quốc. Click ngay!",spam,spam_promo
+78,"Quảng cáo: Dịch vụ tăng follow Facebook, TikTok uy tín giá rẻ chỉ 10k/1000 follow.",spam,spam_promo
+79,"Tặng ngay 500.000đ tiền cược miễn phí khi đăng ký tài khoản game bài đổi thưởng uy tín nhất!",spam,spam_promo
+80,"CƠ HỘI VÀNG! Làm việc tại nhà thu nhập 1-2 triệu/ngày chỉ với điện thoại, không cần kinh nghiệm.",spam,spam_promo
+81,"FREE! Win a brand new iPhone 16! Click http://free-prize-win.example.com to claim your reward now!",spam,spam_promo
+82,"URGENT OFFER: 80% OFF luxury watches today only! Visit www.cheap-watches-deal.example.com",spam,spam_promo
+83,"Congratulations! You have been selected for a $1000 Walmart gift card. Claim here!",spam,spam_promo
+84,"Get rich fast with crypto trading signals! Guaranteed 200% profit in 7 days. Join Telegram now.",spam,spam_promo
+85,"Limited time deal! Lose 10kg in 2 weeks with this miracle pill. Order now for free shipping!",spam,spam_promo
+86,"Bạn nhận được mã giảm giá 50% cho đơn hàng tiếp theo. Nhập mã KM50 trước 24h hôm nay!",spam,spam_promo
+87,"Bán đất nền giá rẻ sổ đỏ trao tay, chiết khấu 20% cho 10 khách hàng đầu tiên gọi ngay!",spam,spam_promo
+88,"Nạp thẻ điện thoại hôm nay nhận ngay ưu đãi 100% giá trị thẻ nạp từ nhà mạng!",spam,spam_promo
+89,"Tuyển cộng tác viên bán hàng online hoa hồng cao 40%, không cần bỏ vốn. Inbox ngay!",spam,spam_promo
+90,"HOT! Trải nghiệm sòng bài casino trực tuyến, nạp 100k tặng ngay 200k cho thành viên mới.",spam,spam_promo
+91,"Earn $500 per day working from home! No skills required, sign up now at work-easy.example.com",spam,spam_promo
+92,"Exclusive VIP invitation: Claim your free casino bonus spins today! Play and win big cash!",spam,spam_promo
+93,"Special discount on home insurance! Save up to 60% by clicking this link right now.",spam,spam_promo
+94,"Buy 1 get 2 free on all supplements! Limited stock available, order before midnight.",spam,spam_promo
+95,"WINNER ALERT: Your phone number won $5,000 cash prize! Text WIN to 55443 to claim.",spam,spam_promo
+96,"Mở thẻ tín dụng online miễn phí thường niên, hoàn tiền 10% mọi giao dịch. Đăng ký ngay!",spam,spam_promo
+97,"Giảm giá cực sốc khóa học làm giàu chỉ còn 99k trong hôm nay. Đăng ký kẻo lỡ!",spam,spam_promo
+98,"Thông báo khuyến mãi: Tặng 10GB data miễn phí khi soạn tin DATA gửi 9199.",spam,spam_promo
+99,"Cần tiền gấp? Vay online chỉ cần CCCD, duyệt tự động trong 5 phút, không thẩm định.",spam,spam_promo
+100,"Siêu thị điện máy xả kho cuối năm giảm tới 65% tivi tủ lạnh máy giặt. Xem ngay!",spam,spam_promo
+101,"CẢNH BÁO BẢO MẬT: Tài khoản ngân hàng của bạn bị khóa tạm thời. Truy cập http://bank-verify-login.example.com để xác minh ngay!",spam,malicious_phishing
+102,"Thông báo từ Tòa án: Bạn có giấy triệu tập liên quan đến vụ án rửa tiền. Bấm vào link để xem chi tiết.",spam,malicious_phishing
+103,"Tài khoản Facebook của bạn sẽ bị vô hiệu hóa trong 24h do vi phạm bản quyền. Xác nhận tại http://fb-security-check.example.com",spam,malicious_phishing
+104,"Bưu điện thông báo: Kiện hàng của bạn thiếu địa chỉ, vui lòng truy cập http://vnpost-fee.example.com và nhập thông tin thẻ để nhận hàng.",spam,malicious_phishing
+105,"Chuyển nhầm 50 triệu vào tài khoản bạn, vui lòng bấm vào link hoàn trả hoặc cung cấp mã OTP để xác nhận.",spam,malicious_phishing
+106,"Cảnh báo: Phát hiện đăng nhập lạ từ nước ngoài vào ví MoMo của bạn. Đổi mật khẩu ngay tại http://momo-protect.example.com",spam,malicious_phishing
+107,"Cơ quan Thuế thông báo bạn cần cập nhật thông tin định danh VNeID qua file APK đính kèm để tránh bị phạt.",spam,malicious_phishing
+108,"Gửi bạn ảnh nóng của bạn bị lộ trên mạng, bấm vào http://leak-video-view.example.com để xem và gỡ xuống!",spam,malicious_phishing
+109,"Ngân hàng Vietcombank: Tài khoản của bạn phát sinh giao dịch 15.000.000đ. Nếu không phải bạn, bấm http://vcb-cancel.example.com hủy ngay!",spam,malicious_phishing
+110,"Bạn có hóa đơn tiền điện quá hạn, nếu không thanh toán trong 2 giờ tại link này sẽ bị cắt điện ngay lập tức.",spam,malicious_phishing
+111,"SECURITY ALERT: Your bank account has been suspended due to suspicious activity. Verify your password at http://secure-login-update.example.com",spam,malicious_phishing
+112,"URGENT: Your PayPal account is limited. Click http://paypal-verify-now.example.com and enter your credit card details immediately.",spam,malicious_phishing
+113,"IRS Tax Refund Notification: You are owed $1,450. Submit your SSN and bank details at http://irs-refund-claim.example.com",spam,malicious_phishing
+114,"Apple ID Warning: Someone tried to sign in to your account. Confirm your identity at http://apple-support-verify.example.com",spam,malicious_phishing
+115,"FedEx Delivery Failed: Pay $2.99 redelivery fee at http://fedex-track-pay.example.com or your parcel will be returned.",spam,malicious_phishing
+116,"Your Netflix subscription payment failed. Update your billing info at http://netflix-billing-fix.example.com within 12 hours.",spam,malicious_phishing
+117,"HR Notice: Mandatory salary adjustment form. Download and run SalaryUpdate.exe attached to view your bonus.",spam,malicious_phishing
+118,"Microsoft Security: Your computer is infected with a virus! Call +1-800-999-0000 immediately for tech support.",spam,malicious_phishing
+119,"Congratulations, your wallet won 2.5 BTC! Connect your MetaMask seed phrase at http://claim-btc-airdrop.example.com",spam,malicious_phishing
+120,"Instagram Support: Your account violated community guidelines and will be deleted. Appeal now at http://ig-appeal-form.example.com",spam,malicious_phishing
+121,"Cảnh báo khẩn: Thẻ ATM của bạn sắp hết hạn sử dụng. Vui lòng nhập số thẻ và mã CVV tại http://card-renew.example.com",spam,malicious_phishing
+122,"Công an thành phố thông báo: Bạn có biên lai phạt nguội chưa nộp. Tải app VNeID-Update.apk tại link này để tra cứu.",spam,malicious_phishing
+123,"Tài khoản Shopee của bạn bị khóa do đơn hàng bất thường. Gửi mã OTP vừa nhận được để nhân viên hỗ trợ mở khóa.",spam,malicious_phishing
+124,"Thông báo trúng tuyển việc làm lương cao: Tải tệp HopDong.zip và chạy file bên trong để nhận lịch phỏng vấn.",spam,malicious_phishing
+125,"Zalo Security: Tài khoản của bạn đang bị đăng nhập trên thiết bị khác. Bấm http://zalo-auth.example.com để bảo vệ tài khoản.",spam,malicious_phishing
+126,"Cảnh báo: Bạn đã bị quay lén! Chuyển 5 triệu vào tài khoản này nếu không video sẽ bị gửi cho tất cả danh bạ của bạn.",spam,malicious_phishing
+127,"Dịch vụ công trực tuyến: Cập nhật CCCD gắn chip ngay tại http://dichvucong-fake.example.com để không bị khóa sim.",spam,malicious_phishing
+128,"Gmail Alert: Unusual sign-in detected. Verify your password immediately at http://google-login-check.example.com",spam,malicious_phishing
+129,"Amazon Order #99281: Unauthorized purchase of $899. Cancel now at http://amazon-order-cancel.example.com",spam,malicious_phishing
+130,"Your crypto wallet requires urgent KYC verification. Enter your 12-word recovery phrase at http://wallet-kyc.example.com",spam,malicious_phishing
+131,"Tải ngay phần mềm hack game miễn phí cực mạnh tại http://free-hack-tool.example.com (chỉ cần tắt diệt virus trước khi cài).",spam,malicious_phishing
+132,"Thông báo từ nhà trường: Phụ huynh đóng học phí gấp qua số tài khoản cá nhân 1903888999 trước 17h hôm nay.",spam,malicious_phishing
+133,"Số thuê bao của bạn sẽ bị khóa 2 chiều sau 2 giờ nữa. Bấm phím 1 hoặc truy cập http://sim-unlock.example.com để xác thực.",spam,malicious_phishing
+134,"DHL Express: Your parcel is held at customs. Click http://dhl-customs-pay.example.com to pay clearance fee.",spam,malicious_phishing
+135,"WhatsApp Verification: Someone requested your code. If not you, secure your account at http://wa-verify.example.com",spam,malicious_phishing
+136,"Hệ thống ngân hàng nâng cấp bảo mật, quý khách vui lòng cung cấp mật khẩu Internet Banking và mã OTP để đồng bộ.",spam,malicious_phishing
+137,"Cảnh báo lừa đảo: Hãy bấm vào http://check-scam-now.example.com và đăng nhập tài khoản ngân hàng để kiểm tra an toàn.",spam,malicious_phishing
+138,"Your Microsoft 365 password expires today! Keep your current password by logging in at http://ms365-auth.example.com",spam,malicious_phishing
+139,"You received a voice message from an unknown caller. Download VoiceMsg_2025.scr to listen now.",spam,malicious_phishing
+140,"Urgent: Verify your Binance account immediately at http://binance-security-check.example.com to prevent asset freeze.",spam,malicious_phishing

@@ -1,0 +1,43 @@
+{
+  "trained_at": "2026-12-23T13:18:06.839674+00:00",
+  "dataset_size": 141,
+  "train_size": 112,
+  "test_size": 29,
+  "feedback_samples_used": 1,
+  "best_model": "Multinomial Naive Bayes",
+  "models": {
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.8966,
+      "precision": 0.8333,
+      "recall": 1.0,
+      "f1_score": 0.9091
+    },
+    "Logistic Regression": {
+      "accuracy": 0.8621,
+      "precision": 0.8235,
+      "recall": 0.9333,
+      "f1_score": 0.875
+    },
+    "Random Forest": {
+      "accuracy": 0.7241,
+      "precision": 0.8182,
+      "recall": 0.6,
+      "f1_score": 0.6923
+    }
+  },
+  "eda_summary": {
+    "total_messages": 140,
+    "label_counts": {
+      "ham": 70,
+      "spam": 70
+    },
+    "avg_char_length": {
+      "ham": 57.97,
+      "spam": 103.61
+    },
+    "avg_word_count": {
+      "ham": 12.16,
+      "spam": 17.76
+    }
+  }
+}

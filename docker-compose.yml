@@ -1,0 +1,29 @@
+services:
+  api:
+    build: .
+    container_name: spam-filter-api
+    command: uvicorn app.api:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - app_data:/app/data
+      - app_models:/app/models
+      - app_reports:/app/reports
+
+  ui:
+    build: .
+    container_name: spam-filter-ui
+    command: streamlit run app/ui.py --server.port 8501 --server.address 0.0.0.0
+    environment:
+      - API_URL=http://api:8000
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+    volumes:
+      - app_reports:/app/reports
+
+volumes:
+  app_data:
+  app_models:
+  app_reports:
